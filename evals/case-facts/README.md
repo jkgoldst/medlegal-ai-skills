@@ -64,7 +64,7 @@ Each case runs three times with the skill and three times without it, on the sam
 3. `tools/score.py` adds the line checks and lists every run where a line check and the judge disagree.
 4. A person reads every flagged with-skill run. The judge is wrong often enough that neither instrument wins by default.
 
-The runs here used `claude plugin eval` in Claude Code. To repeat one, put `skills/case-facts/SKILL.md` and `cases/` (as `evals/`) in a plugin folder, then:
+The runs here used `claude plugin eval` in Claude Code. The skill file is withdrawn from this repository while the skill is in validation, so a run cannot be repeated from here today. With the file, put `skills/case-facts/SKILL.md` and `cases/` (as `evals/`) in a plugin folder, then:
 
 ```
 claude plugin eval . --runs 3 --scaffold --trust-plugin --no-publish \

@@ -10,13 +10,13 @@ Each skill is a set of reusable instructions that teaches an AI tool one medical
 
 ## New to AI in medical-legal work?
 
-Read **[Start Here: Set Up AI for Medical-Legal Work](https://qmeaihero.com/start-here.html)** first. It covers choosing an AI environment, what to check before using real records, and trying your first skill on a fictional case.
+Read **[Start Here: Set Up AI for Medical-Legal Work](https://qmeaihero.com/start-here.html)** first. It covers choosing an AI environment, what to check before using real records, and how to test AI on a fictional case.
 
-## Skill #1: `/case-facts`
+## Skill #1: `/case-facts` (coming soon, in validation)
 
 **Catch conflicting facts before they make it into the report.**
 
-[`/case-facts`](./skills/case-facts/SKILL.md) checks identifying and administrative facts across your case documents: examinee name, date of birth, injury dates, claim and case numbers, employer, attorneys, and other parties. It shows what agrees, what conflicts, and what's missing, with the source for every value.
+`/case-facts` checks identifying and administrative facts across your case documents: examinee name, date of birth, injury dates, claim and case numbers, employer, attorneys, and other parties. It shows what agrees, what conflicts, and what's missing, with the source for every value.
 
 It never picks between conflicting values for you. Unresolved facts stay as visible placeholders, such as `[CONFIRM: date of birth]`, rather than being guessed.
 
@@ -24,22 +24,13 @@ It does not review diagnoses, causation, impairment, or legal conclusions.
 
 Page: [qmeaihero.com/case-facts.html](https://qmeaihero.com/case-facts.html)
 
-### Try it on a fictional case first
+### Status
 
-[`skills/case-facts/examples/`](./skills/case-facts/examples/) holds a fictional three-document packet (cover letter, records summary, interview excerpt) and an answer key listing what a correct run should report and what counts as a failure. No real patient information.
+`/case-facts` is in validation. The skill file and its download are withdrawn from this repository until that work is done. It was published briefly as `v0.1.0` on 2026-11-26.
 
-### Install
+The tests stay public, below.
 
-| Tool | Status | How |
-| --- | --- | --- |
-| Claude Code | **Supported.** Tested 2026-11-26 | Copy [`skills/case-facts`](./skills/case-facts/) into `.claude/skills/` in your project folder (or `~/.claude/skills/` to have it everywhere), then type `/case-facts`. A plain request such as "check my case for inconsistent identifying information" also starts it. It reads PDFs and text files. |
-| Claude (claude.ai) | Not tested yet | Download [`case-facts.zip`](./docs/case-facts.zip) and upload it under *Settings → Capabilities → Skills*. |
-| ChatGPT for Clinicians and other chat products | Not tested yet | Attach `SKILL.md` with your documents and ask the AI to follow it. |
-| Codex and other agents that read skill folders | Not tested yet | Copy the folder into the agent's skills folder. |
-
-Please open an issue with what worked and what didn't.
-
-### How it was tested, and the limits
+### How it is tested, and the limits
 
 - **The tests are public.** [`evals/case-facts/`](./evals/case-facts/) holds the rules, 8 of the test cases with answer keys, the scoring tools, and the results, including where the skill failed. Three more cases are held out so that a fix is judged on cases it was not built on.
 - We ran the skill and the same model without it on 11 fictional case files, three times each. Each run was checked against a written list of 10 failures that matter, such as an invented value, a silent choice between conflicting sources, or a quote that is not in the source.
@@ -89,9 +80,6 @@ medlegal-ai-skills/
 │   ├── build-skill-zip.sh   # builds docs/<skill>.zip
 │   └── check_repo.py        # frontmatter, zips match source, links resolve
 ├── skills/
-│   ├── case-facts/
-│   │   ├── SKILL.md
-│   │   └── examples/        # fictional packet and answer key
 │   └── qme-env-audit/       # earlier skill, not currently featured
 └── evals/
     ├── case-facts/          # rules, test cases, scoring tools, results

@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-No change to any skill.
+- **`/case-facts` is withdrawn while it is in validation** (2026-11-30). `skills/case-facts/` and `docs/case-facts.zip` are removed, the `v0.1.0` release is unpublished, and the site marks the skill "Coming soon, in validation". The tests in `evals/case-facts/` stay public.
 
 - The `/case-facts` tests are public: the acceptance rules, 8 test cases with answer keys, the scoring tools, and the results of four runs, in `evals/case-facts/`. Three cases stay held out.
 - `SECURITY.md`, `CONTRIBUTING.md`, and issue templates, with an invented-data-only rule.
