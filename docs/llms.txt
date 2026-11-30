@@ -5,13 +5,13 @@
 ## Pages
 
 - [Home](https://qmeaihero.com/): what the project is
-- [Start Here](https://qmeaihero.com/start-here.html): a guide to setting up AI for medical-legal work, PHI safeguards, and trying a first skill on a fictional case
-- [Skills](https://qmeaihero.com/skills.html): the published skills
-- [/case-facts](https://qmeaihero.com/case-facts.html): compare identifying and administrative facts across case documents and surface conflicts with source evidence
+- [Start Here](https://qmeaihero.com/start-here.html): a guide to setting up AI for medical-legal work, PHI safeguards, and how to test AI on a fictional case
+- [Skills](https://qmeaihero.com/skills.html): the skills, published and coming
+- [/case-facts](https://qmeaihero.com/case-facts.html): coming soon, in validation. Compare identifying and administrative facts across case documents and surface conflicts with source evidence
 
 ## Machine-readable
 
-- [skills.md](https://qmeaihero.com/skills.md): one entry per skill with install path
+- [skills.md](https://qmeaihero.com/skills.md): one entry per skill
 - [sitemap.md](https://qmeaihero.com/sitemap.md)
 - [rss.xml](https://qmeaihero.com/rss.xml)
 

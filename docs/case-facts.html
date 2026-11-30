@@ -35,13 +35,13 @@
 <main class="main">
 
   <section class="hero hero-sub">
-    <div class="eyebrow">Skill #1</div>
+    <div class="eyebrow">Skill #1 · Coming soon, in validation</div>
     <div class="cmd">/case-facts</div>
     <h1>Catch conflicting facts before they make it into the report.</h1>
     <p class="lede">Checks names, dates, claim numbers, and parties across your case documents. Shows what agrees, what conflicts, and what's missing, with the source for every value. It never picks between conflicting values for you.</p>
+    <p class="note"><strong>Coming soon. In validation.</strong> We are still testing <span class="mono">/case-facts</span> before we release it. It is not available to download yet.</p>
     <div class="cta-row">
-      <a class="btn-primary" href="#install">Install and try it</a>
-      <a class="btn-outline" href="https://github.com/jkgoldst/medlegal-ai-skills/blob/main/skills/case-facts/SKILL.md" target="_blank" rel="noopener">Read the full SKILL.md</a>
+      <a class="btn-primary" href="start-here.html">Read the Start Here guide</a>
     </div>
   </section>
 
@@ -122,16 +122,9 @@
     </ul>
     <p>The goal isn't to eliminate every blank. It's to avoid putting an unsupported fact into a signed medical-legal report.</p>
 
-    <h2 id="install">Install it and try the fictional case</h2>
-    <p>Start with the fictional example packet: a cover letter, a records summary, and an interview excerpt, with an answer key. No real patient information.</p>
-    <ul>
-      <li><a href="https://github.com/jkgoldst/medlegal-ai-skills/tree/main/skills/case-facts/examples" target="_blank" rel="noopener">Fictional example packet and answer key</a></li>
-      <li><a href="https://github.com/jkgoldst/medlegal-ai-skills/tree/main/skills/case-facts" target="_blank" rel="noopener">The skill folder on GitHub</a></li>
-      <li><a href="case-facts.zip">Download the skill as a zip</a></li>
-    </ul>
-    <p><strong>Claude Code (tested):</strong> copy the <span class="mono">case-facts</span> folder into <span class="mono">.claude/skills/</span> in your project folder (or <span class="mono">~/.claude/skills/</span> to have it everywhere), then type <span class="mono">/case-facts</span>. A plain request such as "check my case for inconsistent identifying information" also starts it. It reads PDFs and text files.</p>
-    <p><strong>Chat products (not tested yet):</strong> not every chat product supports slash-command skills. Where yours doesn't, attach <span class="mono">SKILL.md</span> with your documents and ask the AI to follow it.</p>
-    <p class="note">Claude Code is the only tool we have tested so far. Tell us what worked and what didn't elsewhere with the Feedback button.</p>
+    <h2 id="install">When can I use it?</h2>
+    <p><span class="mono">/case-facts</span> is in validation. We are still testing it on fictional case files and in more than one AI tool. We will release it here when that work is done.</p>
+    <p>Until then, the skill is not available to download. Use the Feedback button to tell us you want to hear when it is ready.</p>
 
     <h2>Common questions</h2>
     <h3>Does it choose the correct fact?</h3>
@@ -147,9 +140,8 @@
     <h3>Does it guarantee an accurate or compliant report?</h3>
     <p>No. It's one check in the review process. The physician remains responsible for the final report.</p>
 
-    <h2>Try it</h2>
-    <p>Run <span class="mono">/case-facts</span> on the fictional packet first. Then, in an environment authorized for real records, run it with the documents from your next evaluation.</p>
-    <p>Review the conflicts, confirm what you can, and use the resulting facts as the starting point for your report.</p>
+    <h2>In the meantime</h2>
+    <p>Read the <a href="start-here.html">Start Here guide</a>. It covers choosing an AI workspace, protecting patient information, and how to test what an AI tool tells you.</p>
   </article>
 
 </main>
